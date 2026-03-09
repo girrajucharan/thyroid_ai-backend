@@ -1,0 +1,101 @@
+# Maven build artifacts
+target/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Credentials and sensitive data
+ADMIN_CREDENTIALS.txt
+*.env
+.env
+.env.local
+.env.*.local
+credentials.json
+secrets.json
+application-local.properties
+application-dev.properties
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Uploads and runtime files
+uploads/
+temp/
+tmp/
+*.tmp
+
+# Node/npm (if used)
+node_modules/
+npm-debug.log*
+package-lock.json
+yarn.lock
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Gradle (if used)
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# JetBrains IDEs
+*.iml
+.idea/
+
+# Generated source folders
+/src/main/java/com/hospital/generated/
+/src/test/java/com/hospital/generated/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+/data/
+
+# Compiled class files
+*.class
